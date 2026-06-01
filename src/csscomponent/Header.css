@@ -1,0 +1,21 @@
+*{
+    box-sizing: border-box;
+}
+
+.Top-Header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    width: 100%;
+    min-height: 100px;
+    padding: 16px 24px;
+    text-align: center;
+    border-bottom: 2px solid grey;
+}
+.Header-name {
+    border: 2px black solid;
+    border-radius: 14px;
+    margin: 0;
+    padding: 14px 20px;
+}

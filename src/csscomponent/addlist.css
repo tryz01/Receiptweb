@@ -1,0 +1,70 @@
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type="number"] {
+  -moz-appearance: textfield; 
+}
+
+
+.custom-number-input {
+  display: inline-flex;
+  position: relative;
+  width: 100px;
+  border: 2px solid whitesmoke;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: white;
+  transition: border-color 0.2s;
+  justify-content: center;
+  align-items: center;
+}
+
+.custom-number-input:focus-within {
+  border-color: black; 
+}
+
+
+.custom-number-input input[type="number"] {
+  width: 70%;
+  border: none;
+  outline: none;
+  padding: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+  color: #1e293b;
+  cursor: pointer;
+}
+
+
+.nav-buttons {
+  display: flex;
+  flex-direction: column;
+  width: 30%;
+  border-left: 2px solid white;
+}
+
+.nav-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  border: none;
+  height: 50%;
+  font-size: 10px;
+  color: grey;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.nav-btn:hover {
+  background-color: white;
+  color: wheat;
+}
+
+
+.nav-btn.up {
+  border-bottom: 1px solid gray;
+}

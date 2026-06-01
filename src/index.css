@@ -1,0 +1,104 @@
+:root {
+  --text: #5d5247;
+  --text-h: #2f241d;
+  --bg: #fbf4e8;
+  --bg-soft: #fff9f1;
+  --border: #eadfce;
+  --code-bg: #f6ead8;
+  --accent: #c58b4f;
+  --accent-bg: rgba(197, 139, 79, 0.14);
+  --accent-border: rgba(197, 139, 79, 0.38);
+  --social-bg: rgba(255, 249, 241, 0.72);
+  --shadow:
+    rgba(90, 60, 25, 0.12) 0 14px 28px -8px,
+    rgba(90, 60, 25, 0.08) 0 8px 16px -10px;
+
+  --sans: system-ui, "Segoe UI", Roboto, sans-serif;
+  --heading: Georgia, "Times New Roman", serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: light;
+  color: var(--text);
+  background:
+    radial-gradient(circle at top left, rgba(255, 255, 255, 0.72), transparent 34%),
+    radial-gradient(circle at right top, rgba(236, 197, 149, 0.2), transparent 26%),
+    linear-gradient(180deg, #fffaf3 0%, #f8eddc 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: transparent;
+}
+
+#root {
+  width: 1126px;
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  border-inline: 1px solid var(--border);
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  background: linear-gradient(180deg, rgba(255, 251, 245, 0.9), rgba(250, 240, 226, 0.96));
+  box-shadow: var(--shadow);
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 700;
+  color: var(--text-h);
+}
+
+h1 {
+  font-size: 56px;
+  letter-spacing: -1.68px;
+  margin: 32px 0;
+
+  @media (max-width: 1024px) {
+    font-size: 36px;
+    margin: 20px 0;
+  }
+}
+
+h2 {
+  font-size: 24px;
+  line-height: 118%;
+  letter-spacing: -0.24px;
+  margin: 0 0 8px;
+
+  @media (max-width: 1024px) {
+    font-size: 20px;
+  }
+}
+
+p {
+  margin: 0;
+}
+
+code,
+.counter {
+  font-family: var(--mono);
+  display: inline-flex;
+  border-radius: 8px;
+  color: var(--text-h);
+}
+
+code {
+  font-size: 15px;
+  line-height: 135%;
+  padding: 4px 8px;
+  background: var(--code-bg);
+}
